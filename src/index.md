@@ -8,7 +8,6 @@ seo:
   description: I've edited audio podcasts for 10+ years. Now I'm documenting how to make video podcasts with as little stress as possible. I'll cover cameras, lighting, and editing workflows that won't make you want to quit. Join me on Patreon.
 ---
 
-<!-- Landing page for Patreon.com/ichris -->
 
 <div class="max-w-5xl mx-auto">
 
@@ -19,7 +18,7 @@ seo:
     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-8">
       Add video.<br>Skip the overwhelm.<br><span class="text-yellow-400">Keep your sanity.</span>
     </h1>
-    <div class="bg-gray-800 border-l-4 border-yellow-400 rounded p-6 sm:p-8 mb-10">
+    <!-- <div class="bg-gray-800 border-l-4 border-yellow-400 rounded p-6 sm:p-8 mb-10">
       <p class="text-lg text-gray-200 font-semibold mb-4">Get free updates, workflows, and video tutorials delivered to your inbox.</p>
       <form action="https://app.convertkit.com/forms/{{ meta.kitFormId }}/subscriptions" method="POST" class="w-full max-w-2xl">
         <div class="flex flex-col sm:flex-row gap-3">
@@ -39,7 +38,7 @@ seo:
         </div>
         <p class="text-xs text-gray-400 mt-3">Join other editors and podcasters. Unsubscribe anytime.</p>
       </form>
-    </div>
+    </div> -->
 
     <!-- Video, inside the hero background -->
     <div id="watch" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;" class="rounded">
@@ -163,7 +162,7 @@ seo:
     </div>
   </section>
 
-  <section class="mb-16">
+  <!-- <section class="mb-16">
     <div class="bg-gray-900 text-white border-l-4 border-yellow-400 rounded p-6 sm:p-8">
       <p class="text-xl font-bold text-white mb-4">Ready to build your video podcast workflow?</p>
       <form action="https://app.convertkit.com/forms/{{ meta.kitFormId }}/subscriptions" method="POST" class="w-full max-w-2xl">
@@ -185,7 +184,7 @@ seo:
         <p class="text-xs text-gray-400 mt-3">Get tips, tutorials, and templates directly in your inbox.</p>
       </form>
     </div>
-  </section>
+  </section> -->
 
   <!-- ===================== FREE ON YOUTUBE ===================== -->
   <section class="bg-gray-100 rounded px-6 py-10 sm:px-10 mb-16">
@@ -252,7 +251,7 @@ seo:
 
   <!-- ===================== FINAL CTA ===================== -->
   <section id="join" class="full-bleed bg-gray-900 text-white py-12 sm:py-16 text-center">
-    <div class="max-w-5xl mx-auto px-6 sm:px-12">
+    <!-- <div class="max-w-5xl mx-auto px-6 sm:px-12">
       <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">Let's help each other.</h2>
       <p class="text-xl sm:text-2xl text-gray-300 leading-relaxed mb-8 max-w-3xl mx-auto">I'm sharing tips, tutorials, and what's working as I learn it.<br>Subscribe to my newsletter and let's make video podcasts with as little stress as possible.</p>
       <form action="https://app.convertkit.com/forms/{{ meta.kitFormId }}/subscriptions" method="POST" class="max-w-md mx-auto">
@@ -273,7 +272,7 @@ seo:
         </div>
         <p class="text-xs text-gray-400 mt-3">Zero spam. Simple unsubscribe link in every email.</p>
       </form>
-    </div>
+    </div> -->
   </section>
 
 </div>
